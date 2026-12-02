@@ -1,0 +1,63 @@
+{
+  "name": "lavender-dawn-theme",
+  "displayName": "Lavender Dawn & Dusk",
+  "description": "Soft lavender light theme plus a matching dark theme in three brightness levels.",
+  "version": "0.3.0",
+  "publisher": "ga4mrwho",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "light",
+    "dark",
+    "lavender",
+    "purple",
+    "pastel",
+    "soft",
+    "low contrast"
+  ],
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#F9F4FA",
+    "theme": "light"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ga4mrwho/vscode-lavender-theme.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ga4mrwho/vscode-lavender-theme/issues"
+  },
+  "scripts": {
+    "build": "python package.py"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Lavender Dawn",
+        "uiTheme": "vs",
+        "path": "./themes/lavender-dawn-color-theme.json"
+      },
+      {
+        "label": "Lavender Dusk（深）",
+        "uiTheme": "vs-dark",
+        "path": "./themes/lavender-dusk-deep-color-theme.json"
+      },
+      {
+        "label": "Lavender Dusk",
+        "uiTheme": "vs-dark",
+        "path": "./themes/lavender-dusk-color-theme.json"
+      },
+      {
+        "label": "Lavender Dusk（浅）",
+        "uiTheme": "vs-dark",
+        "path": "./themes/lavender-dusk-soft-color-theme.json"
+      }
+    ]
+  }
+}

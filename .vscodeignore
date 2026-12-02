@@ -1,0 +1,6 @@
+.vscode/**
+.gitignore
+package.py
+node_modules/**
+dist/**
+**/*.map
